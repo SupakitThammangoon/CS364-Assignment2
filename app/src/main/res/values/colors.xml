@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="red">#D32F2F</color>
+    <color name="cn_red">#8B0000</color>
+    <color name="gold">#FFD700</color>
+    <color name="cream">#FFF1CC</color>
+</resources>

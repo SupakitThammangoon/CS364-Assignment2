@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="title_size">30sp</dimen>
+    <dimen name="advice_size">20sp</dimen>
+    <dimen name="img_width">500dp</dimen>
+    <dimen name="img_height">500dp</dimen>
+</resources>
